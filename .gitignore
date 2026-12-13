@@ -1,0 +1,8 @@
+.godot/
+build/
+.DS_Store
+# Originalbilder (Rohmaterial, im Spiel unbenutzt)
+/*.jpg
+/*.jpg.import
+/Cartoon*
+/Vintage*

@@ -1,0 +1,103 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://level.gd" id="1"]
+[ext_resource type="Script" path="res://gegenstand.gd" id="2"]
+
+[node name="Level" type="Node3D"]
+script = ExtResource("1")
+titel = "Küche"
+zuege_bis_sieg = 5
+worte = 3
+sie_tempo = 5
+tempo_vater = 4
+tempo_maedchen = 3
+tempo_baby = 0
+sie_text = "Sie schaut nicht mehr zurück."
+
+[node name="Kuechenzeile" type="Node3D" parent="."]
+script = ExtResource("2")
+position = Vector3(-2.5, 0, -3.5)
+titel = "Küchenzeile"
+groesse = Vector2i(4, 1)
+hoehe = 0.9
+farbe = Color(0.75, 0.75, 0.7, 1)
+
+[node name="Kuehlschrank" type="Node3D" parent="."]
+script = ExtResource("2")
+position = Vector3(3.5, 0, -3.5)
+titel = "Kühlschrank"
+hoehe = 1.7
+farbe = Color(0.85, 0.85, 0.9, 1)
+
+[node name="Esstisch" type="Node3D" parent="."]
+script = ExtResource("2")
+position = Vector3(-0.5, 0, -0.5)
+titel = "Esstisch"
+groesse = Vector2i(2, 2)
+hoehe = 0.75
+farbe = Color(0.45, 0.3, 0.18, 1)
+
+[node name="Tuer" type="Node3D" parent="."]
+script = ExtResource("2")
+position = Vector3(-3.5, 0, -1.5)
+art = 2
+titel = "Wohnungstür"
+hoehe = 0.5
+farbe = Color(0.55, 0.35, 0.2, 1)
+
+[node name="Koffer" type="Node3D" parent="."]
+script = ExtResource("2")
+position = Vector3(-2.5, 0, 2.5)
+art = 5
+titel = "Ihr Koffer"
+hoehe = 0.5
+farbe = Color(0.4, 0.3, 0.2, 1)
+
+[node name="Tasse" type="Node3D" parent="."]
+script = ExtResource("2")
+position = Vector3(-2.5, 0, -0.5)
+art = 1
+titel = "Ihre Lieblingstasse"
+text = "Du hast sie nie weggeräumt."
+hoehe = 0.5
+farbe = Color(0.3, 0.5, 0.7, 1)
+
+[node name="Mutter" type="Node3D" parent="."]
+script = ExtResource("2")
+position = Vector3(3.5, 0, 3.5)
+art = 3
+titel = "Sie"
+hoehe = 0.5
+farbe = Color(0.4, 0.3, 0.2, 1)
+
+[node name="Vater" type="Node3D" parent="."]
+script = ExtResource("2")
+position = Vector3(0.5, 0, 2.5)
+art = 4
+titel = "Vater"
+hoehe = 0.5
+farbe = Color(0.4, 0.3, 0.2, 1)
+
+[node name="Maedchen" type="Node3D" parent="."]
+script = ExtResource("2")
+position = Vector3(1.5, 0, 2.5)
+art = 6
+titel = "Mädchen"
+hoehe = 0.5
+farbe = Color(0.4, 0.3, 0.2, 1)
+
+[node name="Wickeltisch" type="Node3D" parent="."]
+script = ExtResource("2")
+position = Vector3(-0.5, 0, 2.5)
+titel = "Wickeltisch"
+text = "Hier liegt das Baby."
+hoehe = 0.75
+farbe = Color(0.85, 0.8, 0.72, 1)
+
+[node name="Baby" type="Node3D" parent="."]
+script = ExtResource("2")
+position = Vector3(-0.5, 0, 2.5)
+art = 7
+titel = "Baby"
+steht_auf = 0.75
+

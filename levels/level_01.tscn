@@ -1,0 +1,178 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://level.gd" id="1"]
+[ext_resource type="Script" path="res://gegenstand.gd" id="2"]
+[ext_resource type="PackedScene" path="res://modelle/couch.gltf" id="3"]
+[ext_resource type="PackedScene" path="res://modelle/table_low.gltf" id="4"]
+[ext_resource type="PackedScene" path="res://modelle/cabinet_medium.gltf" id="5"]
+[ext_resource type="PackedScene" path="res://modelle/cabinet_small.gltf" id="6"]
+[ext_resource type="PackedScene" path="res://modelle/rug_rectangle_A.gltf" id="7"]
+[ext_resource type="PackedScene" path="res://modelle/cactus_medium_A.gltf" id="8"]
+[ext_resource type="PackedScene" path="res://modelle/wine_bottle.gltf" id="9"]
+[ext_resource type="Texture2D" path="res://bilder/foto.jpg" id="10"]
+
+[node name="Level" type="Node3D" unique_id=1563039227]
+script = ExtResource("1")
+dialog_anfang = Array[String](["SCHWARZ: 12. Juni 1973.", "Mutter: Ich gehe.", "Vater: Das kannst du uns nicht antun.", "TITEL: Lass sie nicht gehen"])
+worte = 2
+sie_text = "Sie hat ihre Jacke schon an."
+
+[node name="Teppich" type="Node3D" parent="." unique_id=322391406]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.5, 0, -2.5)
+script = ExtResource("2")
+modell = ExtResource("7")
+modell_skalierung = Vector3(1.3, 0.3, 1.45)
+titel = "Teppich"
+groesse = Vector2i(4, 3)
+hoehe = 0.02
+farbe = Color(0.25, 0.42, 0.45, 1)
+blockiert = false
+
+[node name="Sofa" type="Node3D" parent="." unique_id=1926356110]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.5, 0, -3.5)
+script = ExtResource("2")
+modell = ExtResource("3")
+modell_skalierung = Vector3(0.97, 0.8, 0.62)
+titel = "Sofa"
+groesse = Vector2i(3, 1)
+hoehe = 0.7
+farbe = Color(0.3, 0.4, 0.45, 1)
+
+[node name="Couchtisch" type="Node3D" parent="." unique_id=1749606425]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.5, 0, -1.5)
+script = ExtResource("2")
+modell = ExtResource("4")
+modell_skalierung = Vector3(0.8, 0.7, 0.62)
+titel = "Couchtisch"
+groesse = Vector2i(2, 1)
+hoehe = 0.35
+
+[node name="Foto" type="Node3D" parent="." unique_id=714859306]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.5, 0, -1.5)
+script = ExtResource("2")
+art = 8
+bild = ExtResource("10")
+titel = "Foto"
+text = "Euer erster Urlaub. Sie hat es nie weggeräumt."
+farbe = Color(0.3, 0.5, 0.7, 1)
+steht_auf = 0.35
+
+[node name="Fernsehschrank" type="Node3D" parent="." unique_id=475296221]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.5, 0, -0.5)
+script = ExtResource("2")
+modell = ExtResource("5")
+modell_skalierung = Vector3(0.95, 0.9, 0.95)
+modell_drehung = 90.0
+titel = "Fernseher"
+groesse = Vector2i(1, 2)
+hoehe = 0.9
+farbe = Color(0.2, 0.17, 0.15, 1)
+
+[node name="Buecherregal" type="Node3D" parent="." unique_id=2023193611]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.5, 0, -3.5)
+script = ExtResource("2")
+titel = "Bücherregal"
+groesse = Vector2i(2, 1)
+hoehe = 1.5
+farbe = Color(0.4, 0.27, 0.16, 1)
+
+[node name="Pflanze" type="Node3D" parent="." unique_id=861902902]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.5, 0, 3.5)
+script = ExtResource("2")
+modell = ExtResource("8")
+titel = "Zimmerpflanze"
+hoehe = 0.9
+farbe = Color(0.2, 0.5, 0.25, 1)
+
+[node name="Wickeltisch" type="Node3D" parent="." unique_id=109829339]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.5, 0, -1.5)
+script = ExtResource("2")
+modell = ExtResource("6")
+modell_skalierung = Vector3(0.9, 0.75, 0.9)
+titel = "Wickeltisch"
+text = "Hier liegt das Baby."
+hoehe = 0.75
+farbe = Color(0.85, 0.8, 0.72, 1)
+
+[node name="Tuer" type="Node3D" parent="." unique_id=1825010265]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.5, 0, -3.5)
+script = ExtResource("2")
+art = 2
+titel = "Wohnungstür"
+farbe = Color(0.55, 0.35, 0.2, 1)
+
+[node name="Koffer" type="Node3D" parent="." unique_id=423260899]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.5, 0, 1.5)
+script = ExtResource("2")
+art = 5
+titel = "Ihr Koffer"
+
+[node name="Mutter" type="Node3D" parent="." unique_id=841576042]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.5, 0, 1.5)
+script = ExtResource("2")
+art = 3
+titel = "Sie"
+
+[node name="Vater" type="Node3D" parent="." unique_id=2121323120]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.5, 0, -2.5)
+script = ExtResource("2")
+art = 4
+titel = "Vater"
+
+[node name="Maedchen" type="Node3D" parent="." unique_id=1407813298]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.5, 0, 2.5)
+script = ExtResource("2")
+art = 6
+titel = "Mädchen"
+
+[node name="Baby" type="Node3D" parent="." unique_id=1105270689]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.5, 0, -1.5)
+script = ExtResource("2")
+art = 7
+titel = "Baby"
+steht_auf = 0.75
+
+[node name="Revolver" type="Node3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.5, 0, -3.5)
+script = ExtResource("2")
+art = 9
+titel = "Revolver"
+text = "Liegt auf dem Regal."
+steht_auf = 1.5
+
+[node name="Bier" type="Node3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.5, 0, -1.5)
+script = ExtResource("2")
+titel = "Flasche Bier"
+modell = ExtResource("9")
+modell_skalierung = Vector3(0.4, 0.4, 0.4)
+steht_auf = 0.35
+blockiert = false
+
+[node name="Lego1" type="Node3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.5, 0, 1.5)
+script = ExtResource("2")
+art = 10
+titel = "Legosteine"
+text = "Hier können nur Kinder stehen bleiben."
+
+[node name="Lego2" type="Node3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.5, 0, 0.5)
+script = ExtResource("2")
+art = 10
+titel = "Legosteine"
+text = "Hier können nur Kinder stehen bleiben."
+
+[node name="Lego3" type="Node3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.5, 0, 2.5)
+script = ExtResource("2")
+art = 10
+titel = "Legosteine"
+text = "Hier können nur Kinder stehen bleiben."
+
+[node name="Lego4" type="Node3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.5, 0, -0.5)
+script = ExtResource("2")
+art = 10
+titel = "Legosteine"
+text = "Hier können nur Kinder stehen bleiben."
